@@ -1,0 +1,6 @@
+{
+  "name": "PathLedger",
+  "description": "Application tracker for jobs, scholarships, grants, and projects paired with an AI-powered finance assistant and budget advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
